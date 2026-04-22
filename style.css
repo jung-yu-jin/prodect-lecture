@@ -41,6 +41,11 @@ body {
     background-color: var(--button-hover-bg-color);
 }
 
+#generator-btn:disabled {
+    background-color: #cccccc;
+    cursor: not-allowed;
+}
+
 #result {
     margin-top: 2rem;
     display: flex;
